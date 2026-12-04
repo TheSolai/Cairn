@@ -1,0 +1,24 @@
+[package]
+name = "cairn-mcp"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Cairn MCP server: exposes the vault to any MCP client over localhost"
+
+[dependencies]
+cairn-core = { path = "../cairn-core" }
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+axum = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync", "io-std", "signal"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+rand.workspace = true
+parking_lot.workspace = true
+uuid.workspace = true
+reqwest.workspace = true
+hex.workspace = true
+time.workspace = true

@@ -1,0 +1,28 @@
+[package]
+name = "cairn-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Cairn core: local-first personal memory vault, distillation loop, persona exports"
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rusqlite.workspace = true
+argon2.workspace = true
+sha2.workspace = true
+hmac.workspace = true
+rand.workspace = true
+hex.workspace = true
+uuid.workspace = true
+time.workspace = true
+zip.workspace = true
+quick-xml.workspace = true
+pulldown-cmark.workspace = true
+pdf-extract.workspace = true
+base64.workspace = true
+log.workspace = true
+parking_lot.workspace = true

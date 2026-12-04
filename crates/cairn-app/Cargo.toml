@@ -1,0 +1,32 @@
+[package]
+name = "cairn-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Cairn — a private, portable memory for your AI. Standalone macOS app."
+
+[[bin]]
+name = "cairn"
+path = "src/main.rs"
+
+[dependencies]
+cairn-core = { path = "../cairn-core" }
+cairn-bridge = { path = "../cairn-bridge" }
+cairn-mcp = { path = "../cairn-mcp" }
+
+anyhow.workspace = true
+log.workspace = true
+env_logger.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+time.workspace = true
+uuid.workspace = true
+tokio = { version = "1", features = ["rt", "rt-multi-thread"] }
+parking_lot.workspace = true
+
+# Both backends enabled so eframe can fall back from wgpu/Metal to glow at runtime.
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+egui = "0.31"
+egui_extras = { version = "0.31", features = ["image"] }
+rfd = "0.15"

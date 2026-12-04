@@ -1,0 +1,32 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Built app + release payloads
+dist/
+
+# Swift bridge build output
+swift/build/
+*.dylib
+
+# macOS noise
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode / SwiftPM
+.swiftpm/
+*.xcresult/
+
+# Logs
+*.log
+*.profraw
+default.profraw
+
+# Local secrets
+.env
+.env.*
+
+# Editors
+.vscode/
+.idea/

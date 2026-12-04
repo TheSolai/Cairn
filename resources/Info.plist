@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Cairn</string>
+    <key>CFBundleDisplayName</key>
+    <string>Cairn</string>
+    <key>CFBundleIdentifier</key>
+    <string>ai.cairn.app</string>
+    <key>CFBundleExecutable</key>
+    <string>Cairn</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en-GB</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.productivity</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSSupportsAutomaticGraphicsSwitching</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Cairn — a private, portable memory for your AI.</string>
+
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Cairn records voice memos only when you ask it to, and transcribes them on this Mac with Apple Speech.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Cairn transcribes your voice memos on this Mac. The audio and the transcript never leave your computer.</string>
+
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>https</string>
+    </array>
+</dict>
+</plist>
